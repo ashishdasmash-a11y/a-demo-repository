@@ -1,4 +1,4 @@
 # a-demo-repository
 This is my first Git repository
 <br>
-Author : Ashish Das
+Author : Ashish (CS)
